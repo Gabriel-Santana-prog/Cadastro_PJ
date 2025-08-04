@@ -1,0 +1,13 @@
+/home/ubuntu/empresa-api/src/main/java/com/exemplo/empresaapi/repository/EmpresaRepository.java
+/home/ubuntu/empresa-api/src/main/java/com/exemplo/empresaapi/model/PerfilUsuario.java
+/home/ubuntu/empresa-api/src/main/java/com/exemplo/empresaapi/controller/EmpresaController.java
+/home/ubuntu/empresa-api/src/main/java/com/exemplo/empresaapi/model/Socio.java
+/home/ubuntu/empresa-api/src/main/java/com/exemplo/empresaapi/controller/UsuarioController.java
+/home/ubuntu/empresa-api/src/main/java/com/exemplo/empresaapi/model/Empresa.java
+/home/ubuntu/empresa-api/src/main/java/com/exemplo/empresaapi/service/ValidacaoService.java
+/home/ubuntu/empresa-api/src/main/java/com/exemplo/empresaapi/model/TipoEmpresa.java
+/home/ubuntu/empresa-api/src/main/java/com/exemplo/empresaapi/repository/UsuarioRepository.java
+/home/ubuntu/empresa-api/src/main/java/com/exemplo/empresaapi/model/Usuario.java
+/home/ubuntu/empresa-api/src/main/java/com/exemplo/empresaapi/EmpresaApiApplication.java
+/home/ubuntu/empresa-api/src/main/java/com/exemplo/empresaapi/model/Endereco.java
+/home/ubuntu/empresa-api/src/main/java/com/exemplo/empresaapi/controller/GlobalExceptionHandler.java

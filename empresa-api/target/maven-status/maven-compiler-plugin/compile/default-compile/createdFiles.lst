@@ -1,0 +1,17 @@
+com/exemplo/empresaapi/model/Usuario.class
+com/exemplo/empresaapi/model/Endereco.class
+com/exemplo/empresaapi/controller/GlobalExceptionHandler$ErroValidacao.class
+com/exemplo/empresaapi/controller/GlobalExceptionHandler$ErroGeral.class
+com/exemplo/empresaapi/repository/UsuarioRepository.class
+com/exemplo/empresaapi/service/ValidacaoService.class
+com/exemplo/empresaapi/model/PerfilUsuario.class
+com/exemplo/empresaapi/model/Empresa.class
+com/exemplo/empresaapi/model/Socio.class
+com/exemplo/empresaapi/repository/EmpresaRepository.class
+com/exemplo/empresaapi/controller/EmpresaController$EstatisticasEmpresa.class
+com/exemplo/empresaapi/model/TipoEmpresa.class
+com/exemplo/empresaapi/controller/GlobalExceptionHandler.class
+com/exemplo/empresaapi/controller/UsuarioController.class
+com/exemplo/empresaapi/EmpresaApiApplication.class
+com/exemplo/empresaapi/controller/EmpresaController.class
+com/exemplo/empresaapi/controller/UsuarioController$EstatisticasUsuario.class
